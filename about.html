@@ -1,0 +1,45 @@
+{% extends "Example.html" %}
+
+{% block body %}
+<style>
+   
+    .custom-jumbotron {
+        padding: 40px 20px;
+        border-radius: 15px;
+        transition: all 0.4s ease-in-out; /* تجعل التغير يظهر بسلاسة وليس بشكل مفاجئ */
+        background-color: transparent;
+    }
+
+    
+    .custom-jumbotron:hover {
+        background-color: #f8f9fa; /* يتغير الخلفية إلى رمادي خفيف جداً  */
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); /* ظهور ظل خفيف يعطي إيحاء بالعمق */
+        transform: translateY(-5px); /* حركة رفع بسيطة للأعلى بمقدار 5 بكسل */
+    }
+
+
+    .hover-title {
+        color: #212529;
+        transition: color 0.3s ease;
+    }
+    .hover-title:hover {
+        color: #0d6efd; /* يتغير لون الاسم إلى الأزرق الاحترافي الخاص بـ Bootstrap عند توجيه الماوس */
+    }
+
+    
+    .hover-text {
+        transition: color 0.3s ease;
+    }
+    .hover-text:hover {
+        color: #495057; /* يصبح لون النص أغمق وأوضح عند توجيه الماوس */
+    }
+</style>
+
+<div class="custom-jumbotron text-center">
+    <h1 class="hover-title display-4 fw-bold">Majid Al Musleh</h1>
+    <h3 class="text-primary mb-4">Software Engineer</h3>
+    <p class="lead hover-text mx-auto" style="max-width: 800px; line-height: 1.8;">
+        My name is Majid Al-Malhani, and I'm a software engineer with a passion for creating innovative solutions. With a strong background in programming and a keen eye for detail, I specialize in developing efficient and scalable software applications. I thrive on challenges and enjoy collaborating with teams to bring ideas to life. My goal is to continuously learn and grow in the ever-evolving field of technology, while making a positive impact through my work.
+    </p>
+</div>
+{% endblock %}

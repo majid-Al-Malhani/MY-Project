@@ -1,0 +1,16 @@
+{% extends "Example.html" %}
+
+{% block body %}
+    <h1>My Works</h1>
+    {% for post in posts %}
+        <ul class="list-group" style="margin-bottom: 20px;">
+            <li class="list-group-item active">
+                <h3><a href="/post/{{ post.id }}" style="color: white; text-decoration: none;">{{ post.title }}</a></h3>
+            </li>
+            <li class="list-group-item">
+                <p>{{ post.body }}</p>
+                <small class="text-muted">Published on: {{ post.date }} | Author: {{ post.author }}</small>
+            </li>
+        </ul>
+    {% endfor %}
+{% endblock %}
